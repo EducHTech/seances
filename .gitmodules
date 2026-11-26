@@ -1,0 +1,3 @@
+[submodule "context/modules/mate-rov-quebec"]
+	path = context/modules/mate-rov-quebec
+	url = https://github.com/EducHTech/mate-rov-quebec
